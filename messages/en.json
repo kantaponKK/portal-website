@@ -1,0 +1,460 @@
+{
+  "Header": {
+    "login": "Login",
+    "profile": "Profile",
+    "changePassword": "Change Password",
+    "logout": "Logout",
+    "developer": "Developer",
+    "cddBigData": "CDD Big Data",
+    "requestData": "Request Data",
+    "fourDimension": "Four Dimension",
+    "ckan": "CKAN",
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "documentation": "Documentation",
+    "contact": "Contact",
+    "dataDevelopment": "Data Development",
+    "dataDecision": "Data for Decision Making",
+    "dataSpatial": "Spatial Data for Development (GIS)",
+    "dataForecasting": "Forecasting Data Trends (AI)",
+    "apiService": "API Data Service",
+    "aiChatbot": "AI Chatbot",
+    "openData": "Open Government Data",
+    "publicationDocuments": "Documents",
+    "news": "News",
+    "article": "Article",
+    "manual": "Manual",
+    "infographic": "Infographic",
+    "bigData": "Big Data for Developing",
+    "forDevelopingSustainableQualityofLife": "Sustainable Quality of Life",
+    "dashboard": "DASHBOARD",
+    "informationYouShouldntMiss": "Information you shouldn't miss",
+    "back": "back",
+    "accessibility": "Accessibility"
+  },
+
+  "Home": {
+    "news": "News",
+    "apiForImproveQualityOfLife": "AI for Improve Quality of Life",
+    "apiService": "API Data Service"
+  },
+  
+  "Login": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "enterEmailandPassword": "Enter email and password to login",
+    "forgetPassword": "Forget Password?",
+    "notRegister": "Not Register?",
+    "register": "Register"
+  },
+
+  "CDDBigData": {
+    "title": "CDD Big Data",
+    "description": "This is a big data project",
+    "communityEconomy": "Community Economy",
+    "communityFunds": "Community Funds",
+    "qualityOfLife": "Quality of Life",
+    "communityStrength": "Community Strength"
+  },
+  "InformationSuggestion": {
+    "seeMore": "See more",
+    "household": "Household",
+    "group": "Groups",
+    "millionBaht": "Million Baht",
+    "place": "Places",
+    "baht": "Baht",
+    "plan": "Plans",
+    "baht/person/year": "Baht/Person/Year",
+
+    "headerItem1": "Number of households in 2024",
+    "headerItem2": "Average household income per year 2024",
+    "headerItem3": "Average household expenses per year 2024",
+    "headerItem4": "Number of households that below avg. income of ฿40K/yr in 2024",
+    "headerItem5": "Average happiness level of Thai people in 2024",
+    "headerItem6": "Number of Nawatwithi village in 2024",
+    "headerItem7": "Number of occupational households in 2023",
+    "headerItem8": "Number of savings groups in 2025",
+    "headerItem9": "OTOP product sales volume in 2024",
+    "headerItem10": "Overdue Debt for Women's Fund 2024",
+    "headerItem11": "Number of Kok Nong Na Learning Centers",
+    "headerItem12": "Average household income increased from the Khok Nong Na project",
+    "headerItem13": "Preparation of the sub-district level plan for 2025",
+    "headerItem14": "Number of villages that are being developed in the top 1 in 2023",
+    "headerItem15": "Percentage of villages with tap water systems in 2023",
+    "headerItem16": "Percentage of villages with clean water for consumption in 2023",
+    "headerItem17": "Percentage of villages without government electricity in 2023",
+
+    "communityFunds": "Community Funds",
+    "communityStrength": "Community Strength",
+    "qualityoflife": "Quality of Life",
+    "communityEconomy": "Community Economy"
+  },
+
+  "API": {
+    "dataNotFound": "Data not Found",
+    "communityFunds": "Community Funds",
+    "qualityOfLife": "Quality of Life",
+    "communityEconomy": "Community Economy",
+    "communityStrength": "Community Strength",
+    "search": "Search",
+    "viewAll": "View All"
+  },
+
+  "Search": {
+    "dataNotFound": "Data not Found",
+    "apiService": "API Data Service",
+    "dashboard": "Dashboard"
+  },
+
+  "Options": {
+    "search": "Search",
+
+    "communityLeaders": "Community Leaders",
+    "communityOrganizationsAndCommunityOrganizationNetworks": "Community Organizations and Community Organization Networks",
+    "competenceAssessmentofCommunityLeaders": "Competence Assessment of Community Leaders",
+    "communityPlanning": "Community Development Planning",
+    "assessmentoftheSufficiencyEconomyVillages": "Assessment of the Sufficiency Economy Villages",
+    "occupationalHousehold": "Self-Reliant Household",
+    "productionSavingsGroup": "Saving for Production ",
+    "povertyAlleviationProjects": "Poverty Alleviation Projects",
+    "communityFundManagementCenter": "Community Fund Management Center",
+    "kongtunmae": "The Mother of the Nations's Fund",
+    "economicDevelopmentforSocialEnterprise": "Economic Development for Social Enterprise",
+    "basicMinimumNeeds": "Basic Minimum Needs",
+    "nationalEconomicandSocialBaseData": "National Rural Development",
+    "oTOP": "One Tambon One Product (OTOP)",
+    "kokNongNa": "Kok Nong Na",
+    "royalPatternFabric": "Royal Pattern Fabric",
+    "oTOPInnovativeTourismCommunity": "OTOP Innovative Tourism Community",
+    "kaChaNuRakVillage": "Ka Cha Nu Rak Village",
+    "leadersofChange": "Leaders of Change",
+    "plantGeneticConservationProject": "Plant Genetic Conservation Project",
+    "theLearningCenterandDrivingtheSufficiencyEconomyPhilosophy": "The Sufficiency Economy Learning and Development Center",
+    "cropandVegetablePlantingProject": "Crop and Vegetable Planting Project",
+    "oTOPSalesVolume": "OTOP Sales",
+    "thaiWomenEmpowermentFunds": "Thai Women Empowerment Funds",
+
+    "developmentMap": "Development Map",
+    "communityEconomy": "Community Economy",
+    "qualityofLife": "Quality of life",
+    "communityFund": "Community Funds",
+    "communityStrength": "Community Strength",
+    "poverty": "Poverty",
+    "householdDebt": "Household Debt",
+    "strongSubdistrict": "Strong Subdistrict",
+
+    "dataForecasting": "Data Forecasting (AI)",
+    "incomeGeneration": "Income Generation",
+    "debtResolution": "Debt Resolution",
+    "povertyAlleviation": "Poverty Alleviation",
+    "oTOPProductDevelopment": "OTOP Development",
+    "onlineMarketing": "Online Marketing",
+    "communityTourism": "Community Tourism",
+    "overviewofDataAnalysis": "Overview of Data Analysis",
+    "comparisonofRegionalData": "Regional Data Comparison",
+    "provincialDataComparison": "Provincial Data Comparison",
+    "aIChatbot": "AIChatbot",
+
+    "budget": "Budget",
+    "indicator": "Indicator",
+    "staff": "Staff"
+  },
+
+  "About": {
+    "title": "About",
+    "paragraph1": "The Government has set the 20-year national strategic framework (2018 - 2037). The 6th Strategy is for balancing and developing the public administration system, focusing on increasing the efficiency of public administration in providing services via electronic networks (e-Government) and the Digital Government Development Plan for the Economy and Society. The 4th Strategy is for transforming the public sector into a digital government, requiring government agencies to develop digital capabilities to transform the public sector into a digital government (Digital Government) by using digital technology to improve the efficiency of government administration systematically and systematically.",
+    "paragraph2": "The Community Development Department realizes the importance of such policies and has driven the digital government policy from data integration and data governance management (Data Governance), using digital technology to support operations, upgrading services that meet the needs of the public, disclosing information to the public (Open Data), developing channels for the public to access and facilitate the use of government services at a single point (One Stop Service), driving the organization with digital government personnel by managing the important database of the Community Development Department in the form of Big Data that will lead to the production and delivery of services to the government, society and the public by developing the important and diverse data systems of the Community Development Department to have standards and integrate databases between each other both within the agency and external agencies, and can be analyzed and used for both management and decision-making according to missions for development according to the department's strategy and increasing the potential and efficiency of digital tools for personnel to drive work, as well as supporting the production of services that meet the needs of the public conveniently, quickly, reducing steps and being easy to use."
+  },
+
+  "Contact": {
+    "title": "Contact",
+    "tel": "Tel",
+    "address": "Address",
+    "viewMap": "View Map",
+    "email": "Email",
+    "howToGetTo": "How to get to the department",
+    "location": "The Government Complex  Ratthaprasasanabhakti Building (Building B) 5th Floor  Chaeng Watthana Road Laksi Bangkok 10210",
+    "bts": {
+      "btsTrain": "BTS",
+      "btsGL": "Green Line (Sukhumvit Line) – Continue to Pink Line",
+      "btsGL1": "● Can be traveled by using all types of trains that connect to the Green Line (Sukhumvit Line)",
+      "btsGL2": "● Get off at Wat Phra Krim Mahathat Station (N 17) and change to Pink Line from Wat Phra Krim Mahathat Station (PK 16)",
+      "btsGL3": "● Chaeng Watthana Government Complex Station (PK 12)",
+      "mrtPL": "MRT Pink Line",
+      "mrtPL1": "● Can be traveled by using all types of electric trains that connect to the MRT Pink Line",
+      "mrtPL2": "● Chaeng Watthana Government Complex Station (PK 12)"
+    },
+    "bus": {
+      "bus": "Bus",
+      "bus1": "● Line 52 (Bangchi – Pakkret) => Get off at the National Telecommunications => Walk to Soi Chaeng Watthana 7",
+      "bus2": "● Line 150 (Happyland Bangkapi – Pakkret) => Get off at the National Telecommunications => Walk to Soi Chaeng Watthana 7",
+      "bus3": "● Line 66 (Sai Tai Mai (Taling Chan) – Government Center) => Get off at Government Center Chaeng Watthana",
+      "bus4": "● Line 166 (Victory Monument – Government Center) => Get off at Government Center Chaeng Watthana",
+      "bus5": "● Line 513 (Samrong – Government Center) => Get off at Government Center Chaeng Watthana",
+      "bus6": "● Line 2-36 (Sai Noi – Government Center) => Get off at Government Center Chaeng Watthana",
+      "bus7": "● For more information about buses, contact the BMTA Call Center at 1348"
+    },
+    "carMotorcycle": {
+      "carMotorcycle": "Car/Motorcycle",
+      "carMotorcycle1": "● Use Chaeng Watthana Road, drive straight to Chaeng Watthana Government Complex, Building B",
+      "carMotorcycle2": "● Parking: Around the building and the parking building, Gate 3",
+      "carMotorcycle3": "● It is recommended to park at the parking building, Gate 3 to reduce traffic congestion",
+      "carMotorcycle4": "● Walk into Gate 3 => Turn left, go straight to the elevator, press Floor 5 to the Community Development Department"
+    },
+    "shuttle": {
+      "shuttle1": "● Walk into Soi Chaeng Watthana 7 or take a motorcycle taxi to Building B, Gate 4, 2nd floor (Walk into Gate 4 until you reach the multipurpose area => turn right, go straight to the elevator, press floor 5 => turn right until you reach the Community Development Department",
+      "shuttle2": "● How to connect from Soi Chaeng Watthana 7",
+      "shuttle3": "● Free shuttle",
+      "shuttle4": "● Motorcycle taxi",
+      "shuttle5": "Get off in front of Building B, Gate 4 (Walk into Gate 4 until you reach the multipurpose area => turn right, go straight to the elevator, press floor 5 => turn right until you reach the Community Development Department"
+    }
+  },
+
+  "RequestData": {
+    "apiList": "API List",
+    "viewDetails": "View Details",
+    "latestUpdate": "Latest Update"
+  },
+
+  "Service": {
+    "dataDevelopment": "Data Development",
+    "dataDecision": "Data for Decision Making",
+    "dataSpatial": "Spatial Data for Development (GIS)",
+    "dataForecasting": "Forecasting Data Trends (AI)",
+    "apiService": "API Data Service",
+    "openData": "Open Government Data",
+    "communityFunds": "Community Funds",
+    "communityStrength": "Community Strength",
+    "qualityoflife": "Quality of life",
+    "communityEconomy": "Community Economy"
+  },
+
+  "ChangePassword": {
+    "title": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmNewPassword": "Confirm New Password",
+    "changePasswordButton": "Change Password",
+    "passwordChangedSuccess": "Your password has been changed successfully.",
+    "passwordMismatch": "New Password and Confirm New Password do not match.",
+    "cancelButton": "Cancel",
+    "passwordMustNotTheSameAsPrevious": "Please use a new password that is different from the previous one.",
+    "oldPasswordIsWrong": "Old password is wrong.",
+    "errorOccur": "Error occur."
+  },
+
+  "Footer": {
+    "CDDMI": "Community Development Department Ministry of Interior",
+    "govComplex": "The Government Complex",
+    "buildingB": "Ratthaprasasanabhakti Building (Building B)",
+    "floorNumber": "5th Floor",
+    "CWRoad": "Chaeng Watthana Road",
+    "Laksi": "Laksi",
+    "postalCodeBkk": "Bangkok 10210",
+    "contactSocial": "Contact channels",
+    "contact": "Contact",
+    "ourService": "Our Services",
+    "Phone": "Phone",
+    "AIForecastingSystem": "- AI Forecasting System",
+    "DoChumChon": "- Do ChumChon",
+    "AIGeo": "- AI Geo",
+    "ClickiChumchon": "- Click Chumchon",
+    "visitorCount": "Visitor Count",
+    "times": "times"
+  },
+
+  "Register": {
+    "back": "Back",
+    "backToLoginPage": "Return to the login page",
+    "cddAPIAvailable": "You are approved to access the CDD API Web Service.",
+    "completRegister": "Registration completed",
+    "consentForm": "Consent Form",
+    "confirmTermsAndPolicy": "You have read and accepted the Privacy Policy and Terms and Conditions.",
+    "confirmButton": "Confirm",
+    "nextButton": "Next",
+    "email": "email",
+    "confirm": "confirm",
+    "cancel": "cancel",
+    "pleaseEnterCorrectEmail": "Please enter correct email.",
+    "loginFailed": "Login failed",
+
+    "information": {
+      "agencyInformation": "Agency Information",
+      "agencyType": "Agency Type",
+      "publicAgency": "Government Agency",
+      "privateAgency": "Private Sector Agency",
+      "coordinator": "Coordinator",
+      "samePerson": "Same Person as the Applicant",
+      "otherPerson": "Other Person",
+      "personalInformation": "Personal Information",
+      "userDetail": "User Details Information",
+      "name": "Name",
+      "surname": "Surname",
+      "idCard": "National Identification Number",
+      "mobilePhoneNumber": "Mobile Phone Number",
+      "agencyPhoneNumber": "Agency Telephone Number",
+      "internalContact": "Extension Number",
+      "uploadDocument": "Upload Documents",
+      "limitFileSize": "(Only images and PDF files no larger than 2 MB)",
+
+      "gp20": "Value Added Tax Registration Document (ภ.พ.20)",
+      "certificatedDocument": "Company Registration Certificate (signed by an authorized person and stamped with the company seal)",
+      "representativeDocument": "Company Representative Certificate (Power of Attorney)",
+      "loginAPIDocument": "Access Request Document for API Access",
+      "filePlaceHolder": "Drag and drop files or clips to upload.",
+      "APIDocument": "Documents Approved by the Community Development Department to Access the API*",
+      "officialIdCard": "Government official id card/State Enterprise id card (Not expired)*",
+      "documentConfirmingEmploymentStatus": "A copy of the Appointment Order or Official Document Confirming Employment status*",
+      "copyofIDcard": "Copy of ID card (In some cases, it may be required in conjunction with other documents.)*",
+      "certificateofAuthorizationtoRequestInformationFromGovernmentAgencies": "Certificate of Authorization to Request Information From Government Agencies*",
+
+      "stepper1": "Agency Information",
+      "stepper2": "Personal Information",
+      "stepper3": "Coordinator",
+      "stepper4": "Document Information",
+
+      "email": "Email",
+      "noOptionFound": "No Option Found",
+      "departmentName": "Department",
+      "selectDepartment": "Select Department",
+      "ministryName": "Ministry",
+      "selectMinistry": "Select Ministry",
+
+      "taxId": "TaxID",
+      "filltaxId": "Fill TaxID",
+      "agencyName": "Agency Name",
+      "fillAgencyName": "Fill Agency Name",
+
+      "coordinatorFirstName": "Coordinator's FirstName",
+      "coordinatorLastName": "Coordinator's LastName",
+      "coordinatorID": "Coordinator's National Identification ID",
+      "coordinatorEmail": "Coordinator's Email",
+      "coordinatorPhoneNumber": "Coordinator's Phone Number"
+    },
+
+    "fileComponent": {
+      "filePlaceHolder": "Drag and drop files or clips to upload.",
+      "fileLimitExceeded": "If the files are larger than 2MB, they will be discarded.",
+      "dropFileHere": "Drop the file here..."
+    },
+
+    "OTP": {
+      "inputOTP": "Enter OTP number",
+      "messageOTP": "The system has sent an OTP code to your registered email address.",
+      "within5MinsText": "Please enter the OTP code received within 5 minutes.",
+      "referenceNumber": "Ref",
+      "resendOTP": "Resend OTP code",
+      "serverIsnotresponsePleaseTryAgain": "Server isn't response, please try again.",
+      "timeouted": "Time outed",
+      "invalidOTP": "Invalid OTP",
+      "detailIsIncorrect": "Detail is incorrect.",
+      "errorOccurPleaseTryAgain": "Error occur, please try again."
+    },
+
+    "password": {
+      "setupPassword": "Password Setting",
+      "password": "Password",
+      "passwordPolicy": "Please enter your password according to the password policy.",
+      "tooShortText": "Password length must be at least 8 characters.",
+      "charRequired": "Contains letters (e.g. a-z) and must be a mix of uppercase and lowercase letters.",
+      "upperRequired": "Contains uppercase letters (such as A-Z).",
+      "lowerRequired": "Contains lowercase letters (such as a-z).",
+      "specialRequired": "Contains special characters (such as \"?\", \"#\", \"$\" or \"%\").",
+      "numberRequired": "Contains numbers (such as 0-9).",
+      "confirmPassword": "Confirm password",
+      "mismatchPassword": "Password and Confirmed Password must be matched.",
+      "accessDenyPleaseTryAgain": "Access denied, Please try again."
+    },
+
+    "error": {
+      "timeouted": "Time outed, Please Tryagain",
+      "detailIsIncorrect": "Detail is incorrect.",
+      "serverIsnotresponsePleaseTryAgain": "Server isn't responsed, Please TryAgain",
+      "errorOccurPleaseTryAgain": "Error occur, Please TryAgain",
+
+      "emailisalreadyregistered": "Email is already Registered!",
+      "fileIsToolargeOrserverIsnotresponse": "File is too large or server isn't responsed, Please TryAgain"
+    },
+
+    "requestComplete": {
+      "completeStatus": "Registration for ccess to the system is completed.",
+      "description1": "Your information has been submitted to the administrator for consideration and approval.",
+      "description2": "If the administrator completes the consideration,",
+      "description3": "We will notify you of the approval result via your registerred email."
+    },
+
+    "thaid": {
+      "text": "Those interested in using the system, please register via the ThaID application.",
+      "registerButton": "Register",
+      "idIsAlreadyBeenRegistered": "ID is already been registered.",
+      "errorOccurPleaseTryAgainLater": "Error occur, Please try again later.",
+      "errorOccurPleaseStartOverAgain": "Error occur, Please start over again."
+    }
+  },
+
+  "UserManagement": {
+    "title": "User Management",
+    "titleDetail": "User Management Detail",
+    "user": "User",
+    "loginLog": "Login Log",
+    "userDetail": "User Details Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "idCard": "National Identification Number",
+    "agencyEmail": "Agency email",
+    "agencyPhoneNumber": "Agency Telephone Number",
+    "mobilePhoneNumber": "Mobile Phone Number",
+    "developer": "Developer",
+    "coordinator": "Coordinator",
+    "otherPerson": "Other Person",
+    "agencyDetail": "Agency Details Information ",
+    "agencyType": "Agency Type",
+    "department": "Department",
+    "taxId": "Tax Id",
+    "publicAgencyName": "Ministry",
+    "privateAgencyName": "Agency Name",
+    "fileName": "File Name",
+    "management": "Management",
+    "viewDocument": "View Document",
+    "download": "Download",
+    "documentList": "List of Documents",
+    "remark": "Note",
+    "remarkNotice": "(please add note)",
+
+    "key": "Key",
+    "value": "Value",
+    "description": "Description",
+    "parameter": "Parameter",
+    "type": "Type",
+    "operator": "Operator"
+  },
+
+  "DataSpec": {
+    "key": "Key",
+    "value": "Value",
+    "description": "Description",
+    "parameter": "Parameter",
+    "type": "Type",
+    "operator": "Operator",
+    "apiSpecification": "API Specification",
+    "copy": "Copy"
+  },
+
+  "UserProfile": {
+    "title": "Profile"
+  },
+
+  "UserRegistration": {
+    "title": "User Registration Detail",
+    "reject": "Reject",
+    "approve": "Approve"
+  },
+
+  "Notfound": {
+    "notFound": "Not found",
+    "pageNotFoundPleaseTryAgain": "Page not found, Please try again.",
+    "backToHome": "Back to home"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "cdd-portal-web",
+  "version": "1.0.2",
+  "private": true,
+  "scripts": {
+    "dev": "cross-env NODE_TLS_REJECT_UNAUTHORIZED=0 NODE_OPTIONS=--dns-result-order=ipv4first next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@emotion/cache": "^11.14.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/icons-material": "^6.4.8",
+    "@mui/material": "^6.4.8",
+    "@mui/material-nextjs": "^6.4.3",
+    "@mui/x-data-grid": "^7.27.3",
+    "axios": "^1.8.3",
+    "cdd-portal-web": "file:",
+    "date-fns": "^4.1.0",
+    "dayjs": "^1.11.13",
+    "framer-motion": "^12.5.0",
+    "jotai": "^2.12.2",
+    "jwt-decode": "^4.0.0",
+    "lottie-web": "^5.12.2",
+    "next": "^15.2.4",
+    "next-auth": "^4.24.11",
+    "next-intl": "^4.0.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-dropzone": "^14.3.8",
+    "react-intersection-observer": "^9.16.0",
+    "react-lottie": "^1.2.10",
+    "recoil": "^0.7.7",
+    "swiper": "^11.2.8"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@svgr/webpack": "^8.1.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/react-lottie": "^1.2.10",
+    "cross-env": "^7.0.3",
+    "eslint": "^9",
+    "eslint-config-next": "15.2.0",
+    "typescript": "^5"
+  }
+}

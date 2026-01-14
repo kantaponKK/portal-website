@@ -1,0 +1,55 @@
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --background: var(--background);
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ededed;
+    --foreground: #0a0a0a;
+  }
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+input:-webkit-autofill {
+  box-shadow: 0 0 0 1000px #3C2C6A inset;
+  -webkit-text-fill-color: white;
+  transition: background-color 5000s ease-in-out 0s;
+  padding: 0px 16px !important; /* reduce padding */
+}
+/* #__next {
+  height: 100%;
+} */
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* background-image: url('/images/background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat; */
+}
+
+/* body, html {
+  background-color: #191046 !important;
+} */
+
+
+/* Reset global spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
